@@ -1,0 +1,2 @@
+#11 : Semantic Error! Type mismatch in operands, Got void instead of int.
+#12 : Semantic Error! Mismatch in type of argument 1 of 'take'. Expected 'int' but got 'void' instead.

@@ -1,0 +1,2 @@
+#5 : Semantic Error! Type mismatch in operands, Got int instead of array.
+#6 : Semantic Error! Type mismatch in operands, Got array instead of int.

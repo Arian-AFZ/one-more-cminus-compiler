@@ -1,0 +1,13 @@
+int counter;
+
+void increment(int amount) {
+    counter = counter + amount;
+    output(counter);
+}
+
+void main(void) {
+    counter = 1;
+    increment(2);
+    increment(5);
+    output(counter);
+}

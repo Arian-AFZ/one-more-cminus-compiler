@@ -1,0 +1,12 @@
+int weighted(int n) {
+    int saved;
+    saved = n * 10;
+    if (n < 2) {
+        return saved;
+    }
+    return saved + weighted(n - 1);
+}
+
+void main(void) {
+    output(weighted(5));
+}

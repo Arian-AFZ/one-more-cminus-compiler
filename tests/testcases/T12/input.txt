@@ -1,0 +1,46 @@
+int primes[10];
+int count;
+
+int isprime(int n) {
+    int d;
+    if (n < 2) {
+        return 0;
+    }
+    d = 2;
+    while (d * d < n + 1) {
+        if (n - (n / d) * d == 0) {
+            return 0;
+        }
+        d = d + 1;
+    }
+    return 1;
+}
+
+void collect(int limit) {
+    int i;
+    i = 2;
+    while (i < limit) {
+        if (isprime(i) == 1) {
+            primes[count] = i;
+            count = count + 1;
+        }
+        i = i + 1;
+    }
+}
+
+void main(void) {
+    int k;
+    int sum;
+    count = 0;
+    collect(30);
+    output(count);
+    k = 0;
+    sum = 0;
+    while (k < count) {
+        sum = sum + primes[k];
+        k = k + 1;
+    }
+    output(sum);
+    output(primes[0]);
+    output(primes[count - 1]);
+}

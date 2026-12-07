@@ -1,0 +1,31 @@
+int calls;
+
+int search(int a[], int lo, int hi, int key) {
+    int mid;
+    calls = calls + 1;
+    if (hi < lo) {
+        return -1;
+    }
+    mid = (lo + hi) / 2;
+    if (a[mid] == key) {
+        return mid;
+    }
+    if (a[mid] < key) {
+        return search(a, mid + 1, hi, key);
+    }
+    return search(a, lo, mid - 1, key);
+}
+
+void main(void) {
+    int data[8];
+    int i;
+    calls = 0;
+    i = 0;
+    while (i < 8) {
+        data[i] = i * 3;
+        i = i + 1;
+    }
+    output(search(data, 0, 7, 12));
+    output(search(data, 0, 7, 5));
+    output(calls);
+}

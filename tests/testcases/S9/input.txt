@@ -1,0 +1,8 @@
+void main(void) {
+    int x;
+    int a[3];
+    int idx[2];
+    x[0] = 1;
+    a[idx] = 2;
+    output(a[0]);
+}

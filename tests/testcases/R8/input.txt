@@ -1,0 +1,13 @@
+int frame(int n) {
+    int a[2];
+    a[0] = n;
+    a[1] = n + 1;
+    if (n < 2) {
+        return a[0] + a[1];
+    }
+    return a[0] + a[1] + frame(n - 1);
+}
+
+void main(void) {
+    output(frame(4));
+}

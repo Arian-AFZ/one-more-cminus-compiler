@@ -1,0 +1,15 @@
+int base = 6;
+
+int multiply(int a, int b) {
+    int result = a * b;
+    return result;
+}
+
+int globalResult = multiply(base, 4);
+
+void main(void) {
+    int localResult = globalResult + 1;
+    output(base);
+    output(globalResult);
+    output(localResult);
+}

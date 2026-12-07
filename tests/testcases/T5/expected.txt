@@ -1,0 +1,4 @@
+PRINT    7
+PRINT    6
+PRINT    4
+PRINT    8

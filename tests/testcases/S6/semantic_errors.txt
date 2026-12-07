@@ -1,0 +1,2 @@
+#9 : Semantic Error! Mismatch in type of argument 1 of 'pick'. Expected 'int' but got 'array' instead.
+#10 : Semantic Error! Mismatch in type of argument 2 of 'pick'. Expected 'array' but got 'int' instead.

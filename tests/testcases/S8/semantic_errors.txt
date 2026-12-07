@@ -1,0 +1,2 @@
+#3 : Semantic Error! 'later' is not defined.
+#4 : Semantic Error! 'globalafter' is not defined.

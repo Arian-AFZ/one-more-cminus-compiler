@@ -1,0 +1,19 @@
+int step(int n) {
+    int r;
+    switch (n) {
+        case 0:
+            r = 1;
+            break;
+        case 1:
+            r = 2;
+            break;
+        default:
+            r = n + step(n - 2);
+            break;
+    }
+    return r;
+}
+
+void main(void) {
+    output(step(6));
+}

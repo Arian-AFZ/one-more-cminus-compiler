@@ -1,0 +1,40 @@
+int history[4];
+int seed = 2;
+
+int transform(int x) {
+    switch (x) {
+        case 0:
+            return seed;
+        case 1:
+            return x + seed;
+        default:
+            return x * seed;
+    }
+}
+
+void record(int values[], int size) {
+    int i;
+    i = 0;
+    while (i < size) {
+        values[i] = transform(i);
+        if (values[i] == 4)
+            goto done;
+        i = i + 1;
+    }
+done:
+    output(i);
+}
+
+void main(void) {
+    record(history, 4);
+    output(history[0]);
+    output(history[1]);
+    output(history[2]);
+    switch (history[2]) {
+        case 4:
+            output(44);
+            break;
+        default:
+            output(0);
+    }
+}

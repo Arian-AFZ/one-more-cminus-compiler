@@ -1,0 +1,13 @@
+int pick(int x, int data[]) {
+    return x + data[0];
+}
+
+void main(void) {
+    int n;
+    int a[2];
+    int b[2];
+    n = pick(a, b);
+    n = pick(n, n);
+    n = pick(a[0], b);
+    output(n);
+}

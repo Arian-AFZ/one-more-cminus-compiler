@@ -1,0 +1,8 @@
+void globalvalue;
+void globalarray[2];
+
+void main(void) {
+    void localvalue;
+    void localarray[3];
+    output(0);
+}

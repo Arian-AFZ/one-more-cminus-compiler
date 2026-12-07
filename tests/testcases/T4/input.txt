@@ -1,0 +1,13 @@
+void main(void) {
+    int a;
+    int b;
+    int c;
+    a = 2 + 3 * 4;
+    b = (2 + 3) * 4;
+    c = -7 + 20 / 3;
+    output(a);
+    output(b);
+    output(c);
+    output(a < b);
+    output(a == 14);
+}

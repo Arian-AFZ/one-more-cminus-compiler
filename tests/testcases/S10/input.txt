@@ -1,0 +1,14 @@
+void ping(void) {
+    return;
+}
+
+int take(int x) {
+    return x;
+}
+
+void main(void) {
+    int x;
+    x = ping() + 1;
+    x = take(ping());
+    output(x);
+}

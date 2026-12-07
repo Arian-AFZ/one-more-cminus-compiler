@@ -1,0 +1,14 @@
+int a;
+int b = 3;
+int values[3];
+
+void main(void) {
+    int x;
+    a = x = 5;
+    values[0] = a;
+    values[1] = b;
+    values[2] = values[0] + values[1];
+    output(a);
+    output(x);
+    output(values[2]);
+}

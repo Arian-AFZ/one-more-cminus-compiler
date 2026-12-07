@@ -1,0 +1,12 @@
+int mix(int n) {
+    int left;
+    if (n < 2) {
+        return n + 1;
+    }
+    left = mix(n - 1);
+    return left + mix(n - 2) + n;
+}
+
+void main(void) {
+    output(mix(6));
+}

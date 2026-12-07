@@ -1,0 +1,12 @@
+void emit(int n) {
+    if (n < 1) {
+        goto done;
+    }
+    output(n);
+    emit(n - 1);
+    done: return;
+}
+
+void main(void) {
+    emit(4);
+}

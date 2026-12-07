@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Editors
+.vscode/
+.idea/
+
+# Files the compiler writes into the working directory
+# (/-anchored so the reference files under tests/testcases/ stay tracked)
+/input.txt
+/output.txt
+/parse_tree.txt
+/syntax_errors.txt
+/semantic_errors.txt

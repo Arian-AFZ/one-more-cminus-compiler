@@ -1,0 +1,25 @@
+int inc(int x) {
+    return x + 1;
+}
+
+void main(void) {
+    int x;
+    int a[3];
+    x = 0;
+    a[0] = 2;
+    a[1] = 3;
+    a[2] = 4;
+    while (x < 1) {
+        x = inc(x);
+    }
+    switch (x) {
+        case 0:
+            a[0] = a[0] + 10;
+            break;
+        case 1:
+            goto done;
+        default:
+            a[2] = a[2] + 10;
+    }
+    done: output(a[1]);
+}

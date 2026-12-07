@@ -1,0 +1,4 @@
+#1 : Semantic Error! Illegal type of void for 'globalvalue'.
+#2 : Semantic Error! Illegal type of void for 'globalarray'.
+#5 : Semantic Error! Illegal type of void for 'localvalue'.
+#6 : Semantic Error! Illegal type of void for 'localarray'.

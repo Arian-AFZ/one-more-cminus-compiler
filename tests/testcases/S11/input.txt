@@ -1,0 +1,19 @@
+void badglobal;
+int total;
+
+int scale(int factor, int data[]) {
+    return factor * data[0];
+}
+
+void main(void) {
+    void badlocal;
+    int values[3];
+    int k;
+    total = mystery + 1;
+    k = compute(2);
+    k = scale(1);
+    k = scale(values, values);
+    k = values * 2;
+    break;
+    output(total);
+}

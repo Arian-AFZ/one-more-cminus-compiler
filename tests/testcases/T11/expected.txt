@@ -1,0 +1,3 @@
+PRINT    6
+PRINT    24
+PRINT    25

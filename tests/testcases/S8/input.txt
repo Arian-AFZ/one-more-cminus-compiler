@@ -1,0 +1,16 @@
+int first(int x) {
+    int y;
+    y = later(x);
+    y = globalafter;
+    return y;
+}
+
+int globalafter;
+
+int later(int y) {
+    return y;
+}
+
+void main(void) {
+    output(later(3));
+}
